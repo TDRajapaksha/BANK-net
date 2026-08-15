@@ -5,8 +5,7 @@
 This project simulates a comprehensive enterprise network infrastructure for a banking organization. It demonstrates advanced real-world networking concepts including network segmentation, DHCP pooling, DNS resolution, Email services (SMTP/POP3), Wireless LAN Controller (WLC) deployments, IoT integration, and Access Control Lists (ACLs).
 
 ## 📸 Network Topology Diagram
-*(Upload your `topology.png` to your repository to display it here)*
-![Network Topology Diagram](assets/topology.png)
+![Network Topology Diagram](Topology.png)
 
 ---
 
@@ -53,32 +52,32 @@ This project simulates a comprehensive enterprise network infrastructure for a b
 ## 🌐 Services Breakdown
 
 ### 1. DHCP (Dynamic Host Configuration Protocol)
-![DHCP Server Configuration](assets/dhcp_config.png)
+![DHCP Server Configuration](DHCP POOL.png)
 Managed via the central server, it serves IP addresses, default gateways, and the DNS server IP (`10.10.10.10`) to all nodes across the 5 subnets.
 
 ### 2. DNS & Web Hosting
-![DNS / Web Server Configuration](assets/dns_config.png)
+![DNS / Web Server Configuration](WEB.png)
 The `DNS / WEB Server` hosts a local DNS `A Record`.
 *   **Domain:** `www.td_bank.com`
 *   **Resolves to:** `10.10.10.10`
 *   **Function:** End-user devices can access the internal bank web portal using a user-friendly URL instead of raw IP addresses.
 
 ### 3. Email Service
-![Email Service Configuration](assets/email_config.png)
+![Email Service Configuration](Email.png)
 A dedicated Email server (SMTP/POP3) is configured for internal staff communication.
 *   **Domain:** `td_bank.com` 
 *   **Pre-configured Users:** `admin`, `finance`, `office`, `customer`, `secure`.
 *   **Protocols:** POP3 and SMTP services are active for seamless internal mailing.
 
 ### 4. Wireless LAN (WLAN)
-![Wireless Connection Interface](assets/wireless_connect.png)
+![Wireless Connection Interface](WIRELESS.png)
 Enterprise-grade Wi-Fi is provided using a Lightweight Access Point architecture.
 *   **Controller:** Wireless LAN Controller (`192.168.40.20`).
 *   **Access Points:** Lightweight Access Points centrally managed by the WLC.
 *   **Security:** WPA2-PSK secured networks. SSIDs include `STAFF_WIFI` and `CUS_WIFI`.
 
 ### 5. Internet of Things (IoT)
-![IoT Monitor Dashboard](assets/iot_monitor.png)
+![IoT Monitor Dashboard](IOT secure.png)
 Simulated physical security infrastructure is deployed in the Secure Room.
 *   **Devices:** `Motion Detector` and `Webcam`.
 *   **Integration:** Connected to the network via a Home Gateway.
