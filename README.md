@@ -77,7 +77,7 @@ Enterprise-grade Wi-Fi is provided using a Lightweight Access Point architecture
 *   **Security:** WPA2-PSK secured networks. SSIDs include `STAFF_WIFI` and `CUS_WIFI`.
 
 ### 5. Internet of Things (IoT)
-![IoT Monitor Dashboard](IOT secure.png)
+![IoT Monitor Dashboard](IOT_secure.png)
 Simulated physical security infrastructure is deployed in the Secure Room.
 *   **Devices:** `Motion Detector` and `Webcam`.
 *   **Integration:** Connected to the network via a Home Gateway.
